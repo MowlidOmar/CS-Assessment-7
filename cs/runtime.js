@@ -111,14 +111,19 @@ const extraLargeArray = getSizedArray(100000);
 // console.log("append", resultsAppend.preciseWords);
  
 
-//REPEAR THE PROCESS WITH THE OTHER ARRAYS - largeArray
+//REPEAT THE PROCESS WITH THE OTHER ARRAYS - extraLargeArray
 
-// Try it with second function
+// Try it with first function (append)
+perf.start();
+doublerAppend(extraLargeArray);
+let resultsAppend = perf.stop();
+
+// Try it with second function (insert)
 perf.start();
 doublerInsert(extraLargeArray);
 let resultsInsert = perf.stop();
 
 
 console.log('Results for the extraLargeArray');
-console.log("insert", resultsInsert.preciseWords);
 console.log("append", resultsAppend.preciseWords);
+console.log("insert", resultsInsert.preciseWords);
